@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+data/*.sqlite
+data/*.sqlite-*
+data/*.json
+sites/*
+!sites/.gitkeep
+.DS_Store
